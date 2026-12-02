@@ -23,7 +23,7 @@ By the end you can:
 ## What's in the folder
 
 ```
-ensemble-workshop/
+ml-ensemble-methods-workshop/
 ├── README.md                          # this file: setup, tutorial, expected results, troubleshooting
 ├── requirements.txt
 ├── sst_models.py                      # the two network architectures, checkpoint loading and metrics
@@ -38,7 +38,7 @@ ensemble-workshop/
 ## Setup
 
 You need **Python 3.12** (3.10 or 3.11 also work; 3.13 does not support `torch==2.2.2`). Run these in a terminal,
-inside the `ensemble-workshop` folder:
+inside the `ml-ensemble-methods-workshop` folder:
 
 ```bash
 # macOS and Linux
@@ -156,7 +156,7 @@ before you look at the validation score; check the error correlation before addi
 | You see                                                                                | Likely cause                                              | Fix                                                                                                                      |
 | -------------------------------------------------------------------------------------- | --------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------ |
 | `ModuleNotFoundError: No module named 'torch'` (or `sst_models`)                       | The notebook runs on a different Python than your `.venv` | In your IDE, choose the `.venv` kernel (Select Kernel, top right of the notebook)                                        |
-| `AssertionError: Checkpoints not found` or `FileNotFoundError: ../data/validation.npz` | The notebook's working folder is not `notebooks/` (or not the repo root) | Re-run the Step 0 setup cell: it `chdir`s into `notebooks/` when the kernel started at the repo root. If it still fails, open the `ensemble-workshop` folder in your IDE and use that as the workspace |
+| `AssertionError: Checkpoints not found` or `FileNotFoundError: ../data/validation.npz` | The notebook's working folder is not `notebooks/` (or not the repo root) | Re-run the Step 0 setup cell: it `chdir`s into `notebooks/` when the kernel started at the repo root. If it still fails, open the `ml-ensemble-methods-workshop` folder in your IDE and use that as the workspace |
 | `ERROR: No matching distribution found for torch==2.2.2`                               | Python 3.13 or newer                                      | Create the `.venv` with Python 3.12, or install a newer torch without the version pin                                    |
 | `RuntimeError: Numpy is not available`                                                 | NumPy 2 installed next to torch 2.2                       | `pip install "numpy<2"`, then restart the kernel                                                                         |
 | Step 2 seems stuck                                                                     | Running six networks takes about 30 seconds on a CPU      | Wait for the six lines to print                                                                                          |
